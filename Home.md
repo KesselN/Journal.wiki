@@ -11,3 +11,9 @@ Signed and Unsigned Numbers by Rukshani Athapathu explains how computers differe
 
 Binary and Base Systems as Fast as Possible by Techquickie gives a fast explanation of everything written above. I probably should have started with this video, but either way, all of these gave me a good refresher.
 
+Thursday, January 25th, 2024.
+Working on the assignment: "Configuring virtual machines for use this semester."
+
+I had no troubles installing Linux or Windows 10! Everything went smoothly (although I downloaded both twice on different lab computers because someone was occupying the original computer! However it all worked out in the end.) 
+
+
