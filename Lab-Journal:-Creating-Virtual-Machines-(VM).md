@@ -1,0 +1,1 @@
+Sunday, January 26th, 2024. Working on the assignment "Lab Journal - Creating Virtual Machines"
