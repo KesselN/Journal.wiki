@@ -1,9 +1,13 @@
 Q1: Define 3 terms or concepts used in this lab.
+
 A1: Process Explorer: The program used to find and research processes while a computer or application is running.
+
 A2: Parent Process: The main process that runs smaller processes under the direct control of the parent process.
+
 A3: Paths: A determined route on a hard drive that leads you to where the specific exe or file is located (on the hard drive). 
 
 Q2: What does each process monitor display (column headers) other than process ID (PID) and what do they do?
+
 A: Besides the PID, the process monitor displays: process name, CPU usage, private bytes, working set, process description, and company name.
 
 Process Name: The process name is the given name of the application or process. These can differ from what the application is called outside of the process monitor.
